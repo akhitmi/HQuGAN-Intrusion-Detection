@@ -1,0 +1,58 @@
+[
+  {
+    "noise_scale": 0.0,
+    "entropy_ratio": 0.688,
+    "ground_state_prob": 0.028,
+    "inter_sample_std": 0.0,
+    "roc_auc": 0.7203,
+    "accuracy": 0.5565
+  },
+  {
+    "noise_scale": 0.05,
+    "entropy_ratio": 0.864,
+    "ground_state_prob": 0.058,
+    "inter_sample_std": 0.0043,
+    "roc_auc": 0.705,
+    "accuracy": 0.5565
+  },
+  {
+    "noise_scale": 0.1,
+    "entropy_ratio": 0.755,
+    "ground_state_prob": 0.053,
+    "inter_sample_std": 0.0073,
+    "roc_auc": 0.6819,
+    "accuracy": 0.5565
+  },
+  {
+    "noise_scale": 0.15,
+    "entropy_ratio": 0.84,
+    "ground_state_prob": 0.142,
+    "inter_sample_std": 0.0183,
+    "roc_auc": 0.7077,
+    "accuracy": 0.557
+  },
+  {
+    "noise_scale": 0.2,
+    "entropy_ratio": 0.767,
+    "ground_state_prob": 0.152,
+    "inter_sample_std": 0.0214,
+    "roc_auc": 0.6246,
+    "accuracy": 0.4515
+  },
+  {
+    "noise_scale": 0.3,
+    "entropy_ratio": 0.598,
+    "ground_state_prob": 0.042,
+    "inter_sample_std": 0.0247,
+    "roc_auc": 0.8181,
+    "accuracy": 0.4435
+  },
+  {
+    "noise_scale": 0.5,
+    "entropy_ratio": 0.87,
+    "ground_state_prob": 0.095,
+    "inter_sample_std": 0.0341,
+    "roc_auc": 0.8288,
+    "accuracy": 0.5585
+  }
+]
